@@ -9,6 +9,9 @@ Five important technical concepts
 
 Reset brings the microcontroller into a defined initialization state 
 so firmware can start execution correctly.
+clear GPU register/CPU/MCU
+clear peripharals
+clear program controller 
 
 2. What is a software reset?
 
