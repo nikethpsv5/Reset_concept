@@ -1,0 +1,8 @@
+1.Reset fundamentals-->	Why reset is required; what happens after reset
+2.Reset types-->	Power-on, external, software and watchdog reset
+3.Reset registers-->	RCC_CSR, reset flags, SFTRSTF, RMVF
+-can share above topic tutorial youtube video link here
+-expecting video short duration with explanation
+-Purpose PSV engineer interview cracking
+
+https://youtu.be/jKMv5T96z78
