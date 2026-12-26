@@ -5,11 +5,9 @@ Days 8–10
 Requirement
 
 When the user presses a button, the STM32 must perform a software reset.
-
 After restarting, firmware must identify the reset cause.
 
 Hardware
-
 Use your STM32F303 Discovery board:
 
 PA0: Onboard USER button
@@ -29,41 +27,43 @@ Detect button press.
 Execute NVIC_SystemReset().
 
 Day 9: Reset flag validation
-
 Learn these operations:
 
 // Request software reset
 NVIC_SystemReset();
+
 // Check software-reset flag
 if (__HAL_RCC_GET_FLAG(RCC_FLAG_SFTRST))
 {
     // Software reset detected
 }
+
 // Clear reset flags after recording them
 __HAL_RCC_CLEAR_RESET_FLAGS();
 
 These examples assume an STM32 HAL project with the appropriate device headers.
 
-Important: Read and record the reset flags early during startup, before clearing them. Clearing flags before checking them would destroy your evidence.
+Important: Read and record the reset flags early during startup, before clearing them.
+Clearing flags before checking them would destroy your evidence.
 
 Day 10: Test execution
 
-Test	Expected result
-Power ON board	Firmware initializes
-Press USER button	Software reset occurs
-Check RCC_CSR	Software-reset flag detected
-Restart firmware	LED functionality restored
-Clear reset flags	Previous flags cleared
+Test	                Expected result
+Power ON board	        Firmware initializes
+Press USER button	    Software reset occurs
+Check RCC_CSR	        Software-reset flag detected
+Restart firmware	    LED functionality restored
+Clear reset flags	    Previous flags cleared
+
 PSV debugging scenario
 
 Failure: Button triggers reset, but firmware reports an incorrect reset cause.
 
 Debugging approach:
-
-Inspect RCC_CSR.
-Check when reset flags are read.
-Verify flags were not cleared prematurely.
-Check whether another reset source occurred.
-Repeat the test.
+    1.Inspect RCC_CSR.
+    2.Check when reset flags are read.
+    3.Verify flags were not cleared prematurely.
+    4.Check whether another reset source occurred.
+    5.Repeat the test.
 
 Interview takeaway: You can explain how you used hardware status registers to verify reset behavior.
