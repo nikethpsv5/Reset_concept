@@ -1,0 +1,42 @@
+Day	Topic	What you should understand
+1	Reset fundamentals-->	Why reset is required; what happens after reset
+2	Reset types-->	Power-on, external, software and watchdog reset
+3	Reset registers-->	RCC_CSR, reset flags, SFTRSTF, RMVF
+
+Five important technical concepts
+
+1. What is reset?
+
+Reset brings the microcontroller into a defined initialization state 
+so firmware can start execution correctly.
+
+2. What is a software reset?
+
+A reset requested through firmware, for example using:
+
+NVIC_SystemReset();
+
+3. What is RCC_CSR?
+
+The Reset and Clock Control status register. It contains flags used to investigate reset causes.
+
+4. What is Sleep mode?
+
+A low-power operating mode in which the processor can stop executing instructions until an appropriate wake-up condition occurs.
+
+5. What is WFI?
+
+Wait For Interrupt. It allows the processor to enter sleep while waiting for an interrupt.
+
+Week 1 interview questions
+
+Practise answering:
+
+What happens when a microcontroller resets?
+What is the difference between power-on reset and software reset?
+How do you identify the reset cause?
+What is the difference between Sleep, Stop and Standby?
+How does an interrupt wake the processor?
+How would you debug a system that fails to wake from sleep?
+
+Week 1 target: Answer each question clearly in 30–60 seconds.
