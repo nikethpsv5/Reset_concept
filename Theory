@@ -40,3 +40,12 @@ How does an interrupt wake the processor?
 How would you debug a system that fails to wake from sleep?
 
 Week 1 target: Answer each question clearly in 30–60 seconds.
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+type of reset
+-Power on Reset (POR)---build in chip
+-External Reset(Manual reset)
+-watchdog Tiner
+-brown-out Reset(BOR0
+-software Reset(programmatic reset)
+-Low power wake up Reset
+-JTAG or Debugger Initiated reset
